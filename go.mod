@@ -7,4 +7,4 @@ require (
 	github.com/google/go-querystring v1.0.0
 )
 
-require golang.org/x/net v0.0.0-20200202094626-16171245cfb2 // indirect
+require golang.org/x/net v0.65.0 // indirect
